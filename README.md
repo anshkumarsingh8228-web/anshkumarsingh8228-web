@@ -1,6 +1,6 @@
 ### Hi there, I'm Ansh Kumar 👋
 
-B.Tech CSE student building **full-stack web apps**, **AI voice & automation systems**, and **open-source Linux/Windows developer tools**.
+B.Tech CSE student & beginner learning **full-stack development**, **AI tools**, and **automation** — building practical projects step by step.
 
 ---
 
